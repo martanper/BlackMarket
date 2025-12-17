@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <title>Black Market</title>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary" style="position: fixed; z-index: 2; margin-top: 50px;">
+        <div class="container-fluid">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Переключатель навигации">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="nav nav-pills" style="position: fixed; align-items: center; width: 50%; display: flex; justify-content: space-between;">
+              <li>
+                <a class="navbar-brand" href="index1.html"><img src="d6276d5d5b94b5c0e17ab010429921fd9a3cd3f4_grpspw0rDU.png" style="width:100px;"></a>
+              </li>
+              <li class="nav-item" style="background-color: rgba(0, 0, 0, 0.13); backdrop-filter: blur(10px); border-radius: 10px;">
+                <a class="nav-link active" aria-current="page" href="index1.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house" viewBox="0 0 16 16">
+                  <path d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V8.207l.646.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293zM13 7.207V13.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V7.207l5-5z"/>
+                </svg> Главная</a>
+              </li>
+              <li class="nav-item" style="background-color: rgba(0, 0, 0, 0.13); backdrop-filter: blur(10px); border-radius: 10px;">
+                <a class="nav-link" href="catalog.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag" viewBox="0 0 16 16">
+                  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/>
+                </svg> Каталог</a>
+              </li>
+              <li class="nav-item" style="background-color: rgba(0, 0, 0, 0.13); backdrop-filter: blur(10px); border-radius: 10px;">
+                <a class="nav-link" href="contacts.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
+                  <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
+                </svg> Контакты</a>
+              </li>
+              <li class="nav-item" style="background-color: rgba(0, 0, 0, 0.13); backdrop-filter: blur(10px); border-radius: 10px;">
+                <a class="nav-link" href="cart.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-basket" viewBox="0 0 16 16">
+                  <path d="M5.757 1.071a.5.5 0 0 1 .172.686L3.383 6h9.234L10.07 1.757a.5.5 0 1 1 .858-.514L13.783 6H15a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1v4.5a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 1 13.5V9a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h1.217L5.07 1.243a.5.5 0 0 1 .686-.172zM2 9v4.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V9zM1 7v1h14V7zm3 3a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 4 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 6 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 8 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3a.5.5 0 0 1 .5-.5m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3a.5.5 0 0 1 .5-.5"/>
+                </svg> Корзина</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+    </header>
+    <main>
+      <div class="row">
+        <div class="col-2">
+        </div>
+        <div class="col" style="text-align: center; margin-top: 100px;">
+          <p class="fw-bold fs-1">BLACK MARKET</p>
+        </div>
+        <div class="col-2">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-2"></div>
+        <div class="col">
+          <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel" style="margin-top: 50px; opacity: 0; transition: opacity 0.5s ease-in-out;">
+            <div class="carousel-inner" style="box-shadow: inset 0 -8em 6em rgba(0, 0, 0, 0.5)">
+              <div class="carousel-item active" style="position: relative; z-index: -1;">
+                <img src="Screenshot 2024-01-23 134205.png" class="d-block w-100" alt="Saiga-12K" style="width: 500px; height: 500px; object-fit: cover;">
+                <div class="carousel-caption d-none d-md-block" style="color: aliceblue;">
+                  <h5>Сайга 12К</h5>
+                  <p class="font-monospace">В нашем ассортименте есть огнестрельное оружие! Как нарезное так и гладкоствольное</p>
+                </div>
+              </div>
+              <div class="carousel-item" style="position: relative; z-index: -1;">
+                <img src="2024-01-04[06-35] (0).png" class="d-block w-100" alt="AH-1 Cobra" style="width: 500px; height: 500px; object-fit: cover;">
+                <div class="carousel-caption d-none d-md-block" style="color: aliceblue;">
+                  <h5>Винтовка Мосина Снайперская (Archangel)</h5>
+                  <p class="font-monospace">Также высокоточные образцы стрелкового вооружения</p>
+                </div>
+              </div>
+              <div class="carousel-item" style="position: relative; z-index: -1;">
+                <img src="Forza Horizon 4 7_21_2021 2_23_30 AM.png" class="d-block w-100" alt="KTM X-BOW R" style="width: 500px; height: 500px; object-fit: cover;">
+                <div class="carousel-caption d-none d-md-block" style="color: aliceblue;">
+                  <h5>KTM X-BOW R</h5>
+                  <p class="font-monospace">Так же Автомобили</p>
+                </div>
+              </div>
+              <div class="carousel-item" style="position: relative; z-index: -1;">
+                <img src="War Thunder 01_04_2022 9_55_21 pm.png" class="d-block w-100" alt="AH-1 Cobra" style="width: 500px; height: 500px; object-fit: cover;">
+                <div class="carousel-caption d-none d-md-block" style="color: aliceblue;">
+                  <h5>AH-1 Cobra (Япония)</h5>
+                  <p class="font-monospace">И редкие образцы военной техники!</p>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+        <div class="col-2"></div>
+      </div>
+      
+      <div class="row">
+        <div class="col-1"></div>
+        <div class="col" style="margin-top: 50px; margin-bottom: 50px;">
+          <p class="fw-bold fs-1">Рекомендации</p>
+        </div>
+        <div class="col-1"></div>
+      </div>
+      
+      <div class="row" id="cards" style="opacity: 0; transition: opacity 0.5s ease-in-out;">
+        <div class="col-3 d-flex justify-content-center">
+          <div class="card" style="width: 18rem;">
+            <img src="2024-08-16[22-50]_-184.1, -0.4, 205.4_0.0, -0.9, 0.1, -0.3_13.87 (0).png" class="card-img-top" alt="Work">
+            <div class="card-body">
+              <p class="fw-bold fs-4">Работа</p>
+              <p class="card-text">Зачистка любой параши от любых тел (дикие, чвк и даже ваших сокомандников).</p>
+              <button type="button" class="btn btn-primary add-to-cart" data-product-id="${product.id}">Позвонить</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-3 d-flex justify-content-center" style="margin-top: 20px;">
+          <div class="card" style="width: 18rem;">
+            <img src="EscapeFromTarkov 08_02_2024 6_22_30 pm.png" class="card-img-top" alt="Work">
+            <div class="card-body">
+              <p class="fw-bold fs-4">Работа</p>
+              <p class="card-text">Тарковская уборщица - Уборка на территории Завода. Возможна оплата "Обдолбосами"</p>
+              <button type="button" class="btn btn-primary add-to-cart" data-product-id="${product.id}">Позвонить</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-3 d-flex justify-content-center">
+          <div class="card" style="width: 18rem;">
+            <img src="2024-08-15[03-41]_-48.0, 28.6, -95.1_0.1, -0.8, 0.1, 0.6_11.80 (0).png" class="card-img-top" alt="Work">
+            <div class="card-body">
+              <p class="fw-bold fs-4">Работа</p>
+              <p class="card-text">Чистильщик развязки - Зачистка на территории Развязки. Возможна оплата хорошими патронами</p>
+              <button type="button" class="btn btn-primary add-to-cart" data-product-id="${product.id}">Позвонить</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-3 d-flex justify-content-center">
+          <div class="card" style="width: 18rem;">
+            <img src="2024-08-26[21-19]_-468.1, 16.5, -433.4_-0.1, 0.8, -0.2, -0.5_15.28 (copy).png" class="card-img-top" alt="Work">
+            <div class="card-body">
+              <p class="fw-bold fs-4">Работа</p>
+              <p class="card-text">Нужно разобраться с местыми, оплата договорная</p>
+              <button type="button" class="btn btn-primary add-to-cart" data-product-id="${product.id}">Позвонить</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    
+  <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+    <script>
+      window.onload = function() {
+        document.getElementById('carouselExampleControls').style.opacity = 1;
+        document.getElementById('cards').style.opacity = 1;
+      };
+    </script>
+    <div class="col-md-4 d-flex align-items-center">
+      <a href="/" class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1">
+        <svg class="bi" width="30" height="24"><use xlink:href="#bootstrap"></use></svg>
+      </a>
+      <span class="mb-3 mb-md-0 text-body-secondary">© 2024 Company, Inc</span>
+    </div>
+    <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+      <div class="row">
+        <div class="col">
+          <a href="#" class="nav-link px-2 text-body-secondary">О компании</a>
+          <a href="#" class="nav-link px-2 text-body-secondary">Политика конфиденциальности</a>
+        </div>
+      </div>
+      <li class="ms-3"><a class="text-body-secondary" href="#"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+        <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/>
+      </svg></a></li>
+      <li class="ms-3"><a class="text-body-secondary" href="#"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+        <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+      </svg></a></li>
+      <li class="ms-3"><a class="text-body-secondary" href="#"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+        <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+      </svg></use></svg></a></li>
+    </ul>
+  </footer>
+  </body>
+</html>
